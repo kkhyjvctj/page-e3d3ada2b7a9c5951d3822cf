@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "0ab77e9b166d911a2a712054",
+  "owner": "kkhyjvctj",
+  "repo": "page-e3d3ada2b7a9c5951d3822cf",
+  "title": "Fishmix",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e3d3ada2b7a9c5951d3822cf",
+      "a": "Fishmix",
+      "b": "",
+      "entity": "Fishmix",
+      "brand": "Fishmix",
+      "separator": "",
+      "path": "index.html",
+      "hash": "cd26f4c52eea264bfbc3bf4abca4e6807279c378e60dbb5bcd7717d768b05b2c",
+      "content": {
+        "keyword1": "Fishmix",
+        "keyword2": "",
+        "primary_entity": "Fishmix",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "Fishmix 带你轻松跨越网络边界，与朋友畅享原生流媒体与稳定加速，套餐灵活、服务贴心。",
+          "AI_DESCRIPTION": "Fishmix 带你轻松跨越网络边界，与朋友畅享原生流媒体与稳定加速，套餐灵活、服务贴心。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n:root {--wine: #6B1E1E;--wine-dark: #4A1414;--wine-light: #8A2B2B;--ivory: #F9F4EC;--ivory-dark: #E8DFCE;--text: #2A1818;--border: #2A1818}\n* {box-sizing: border-box;margin: 0;padding: 0}\nhtml {}\nbody {font-family: -apple-system, \"PingFang SC\", \"Microsoft YaHei\", sans-serif;background: var(--ivory);color: var(--text);line-height: 1.7;font-size: 16px}\n.layout {display: flex;min-height: 100vh}\nnav.sidebar {position: fixed;left: 0;top: 0;bottom: 0;width: 220px;background: var(--wine);color: var(--ivory);padding: 40px 24px;display: flex;flex-direction: column;gap: 24px;z-index: 100;overflow-y: auto}\nnav.sidebar .brand-mark {font-size: 22px;font-weight: 800;letter-spacing: 1px;margin-bottom: 12px}\nnav.sidebar a {color: var(--ivory);text-decoration: none;font-size: 14px;padding: 6px 0;border-bottom: 1px solid rgba(249,244,236,0.15);transition: color 0.2s}\nnav.sidebar a:hover {color: #FFD89B}\nnav.sidebar .nav-label {font-size: 11px;text-transform: uppercase;letter-spacing: 2px;opacity: 0.5;margin-bottom: 8px}\n.main-wrap {margin-left: 220px;flex: 1;width: calc(100% - 220px)}\n@media (max-width: 768px) {\n  nav.sidebar {display: none}\n  .main-wrap {margin-left: 0;width: 100%}\n}\n.band {width: 100%;padding: 80px 48px}\n.band-wine {background: var(--wine);color: var(--ivory)}\n.band-wine-dark {background: var(--wine-dark);color: var(--ivory)}\n.band-ivory {background: var(--ivory);color: var(--text)}\n.band-ivory-dark {background: var(--ivory-dark);color: var(--text)}\n@media (max-width: 768px) {\n  .band {padding: 50px 20px}\n}\n.hero h1 {font-size: clamp(32px, 5vw, 56px);font-weight: 900;line-height: 1.15;margin-bottom: 20px;max-width: 700px}\n.hero .lead {font-size: 18px;max-width: 560px;opacity: 0.9}\n.hero .hero-meta {margin-top: 32px;display: flex;gap: 16px;flex-wrap: wrap}\n.hero .hero-meta span {border: 2px solid var(--ivory);padding: 8px 16px;font-size: 13px;font-weight: 600}\nh2 {font-size: clamp(24px, 3.5vw, 36px);font-weight: 800;margin-bottom: 20px}\nh3 {font-size: 20px;font-weight: 700;margin-bottom: 12px}\np {margin-bottom: 14px}\n.card {border: 3px solid var(--border);padding: 28px;background: var(--ivory);margin-bottom: 0}\n.card-wine {border-color: var(--wine);background: var(--wine);color: var(--ivory)}\n.plans-stair {display: flex;flex-direction: column;gap: 0;max-width: 720px;margin: 0 auto}\n.plan-step {border: 3px solid var(--border);background: var(--ivory);padding: 32px;position: relative}\n.plan-step:nth-child(1) {margin-left: 0;margin-right: auto;width: 80%}\n.plan-step:nth-child(2) {margin-left: 10%;margin-right: 0;width: 85%;background: var(--wine);color: var(--ivory);border-color: var(--wine)}\n.plan-step:nth-child(3) {margin-left: 5%;margin-right: auto;width: 90%}\n.plan-step .plan-tag {font-size: 12px;text-transform: uppercase;letter-spacing: 2px;font-weight: 700;margin-bottom: 8px;opacity: 0.7}\n.plan-step .plan-name {font-size: 26px;font-weight: 800;margin-bottom: 6px}\n.plan-step .plan-price {font-size: 32px;font-weight: 900;margin-bottom: 4px}\n.plan-step .plan-annual {font-size: 13px;margin-bottom: 20px;opacity: 0.8}\n.plan-step ul {list-style: none;padding: 0}\n.plan-step ul li {padding: 6px 0;font-size: 15px;border-bottom: 1px dashed rgba(0,0,0,0.1)}\n.plan-step ul li:last-child {border-bottom: none}\n.plan-step.card-wine ul li {border-bottom-color: rgba(249,244,236,0.2)}\n.faq-group {margin-bottom: 32px}\n.faq-group h3 {border-bottom: 2px solid var(--wine);padding-bottom: 8px;margin-bottom: 16px}\n.faq-item {border: 3px solid var(--border);padding: 18px;margin-bottom: 12px;background: var(--ivory)}\n.faq-item .q {font-weight: 700;margin-bottom: 8px}\n.steps {display: grid;grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));gap: 0}\n.step-card {border: 3px solid var(--border);padding: 24px;background: var(--ivory);border-right: none}\n.step-card:last-child {border-right: 3px solid var(--border)}\n@media (max-width: 768px) {\n  .step-card {border-right: 3px solid var(--border);border-bottom: none}\n  .step-card:last-child {border-bottom: 3px solid var(--border)}\n}\n.step-card .num {font-size: 40px;font-weight: 900;color: var(--wine);margin-bottom: 8px}\n.clients-list {display: grid;grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));gap: 0}\n.client-card {border: 3px solid var(--border);padding: 20px;background: var(--ivory)}\n.client-card h3 {font-size: 18px}\n.client-card .meta {font-size: 13px;color: var(--wine);font-weight: 600;margin-bottom: 8px}\n.client-card .desc {font-size: 14px;margin-bottom: 12px}\n.client-card a {display: inline-block;border: 2px solid var(--border);padding: 6px 14px;text-decoration: none;color: var(--text);font-size: 13px;font-weight: 600}\n.client-card a:hover {background: var(--wine);color: var(--ivory)}\n</style><div class=\"layout\">\n<nav class=\"sidebar\">\n  <div class=\"brand-mark\">Fishmix</div>\n  <div class=\"nav-label\">目录</div>\n  <a href=\"#start\">开始</a>\n  <a href=\"#about\">认识我们</a>\n  <a href=\"#plans\">套餐选择</a>\n  <a href=\"#guide\">使用指南</a>\n  <a href=\"#clients\">客户端</a>\n  <a href=\"#faq\">常见问题</a>\n</nav>\n<div class=\"main-wrap\">\n<main>\n<section id=\"start\" class=\"band band-wine hero\">\n  <h1>Fishmix，陪你游向更广阔的海域</h1>\n  <p class=\"lead\">嘿，朋友。无论你是想追剧、打游戏还是安静地翻翻外网资料，Fishmix 都准备好了稳定的线路和贴心的陪伴。像一条灵活的鱼，带你穿梭在网络的大海里。</p>\n  <div class=\"hero-meta\">\n    <span>原生流媒体</span>\n    <span>专线优化</span>\n    <span>多设备同享</span>\n  </div>\n</section>\n\n<section id=\"about\" class=\"band band-ivory\">\n  <h2>我们是谁</h2>\n  <p>Fishmix 是一群热爱自由网络的朋友聚在一起做的小而美的加速服务。我们不追求铺天盖地的营销，只希望每一位用户都能像和朋友聊天一样轻松地用上好线路。</p>\n  <p>从基础追剧到高带宽游戏加速，我们准备了不同档位的方案。每一台设备、每一条线路，我们都亲手调校过，让你用起来不用操心技术细节。</p>\n</section>\n\n<section id=\"plans\" class=\"band band-ivory-dark\">\n  <h2>选个适合你的套餐</h2>\n  <p>三个档位，像楼梯一样一步步往上走。先看看你需要多少流量和几台设备，再挑最合适的那一级就好。</p>\n  <div class=\"plans-stair\">\n    <div class=\"plan-step\">\n      <div class=\"plan-tag\">入门</div>\n      <div class=\"plan-name\">基础版</div>\n      <div class=\"plan-price\">¥15/月</div>\n      <div class=\"plan-annual\">按年付仅需 ¥150/年</div>\n      <ul>\n        <li>每月 100GB 流量</li>\n        <li>支持 3 台设备同时在线</li>\n        <li>解锁基础流媒体</li>\n        <li>普通线路节点池</li>\n      </ul>\n    </div>\n    <div class=\"plan-step card-wine\">\n      <div class=\"plan-tag\">推荐</div>\n      <div class=\"plan-name\">旗舰版</div>\n      <div class=\"plan-price\">¥35/月</div>\n      <div class=\"plan-annual\">按年付仅需 ¥350/年</div>\n      <ul>\n        <li>每月 300GB 流量</li>\n        <li>支持 5 台设备同时在线</li>\n        <li>全节点原生流媒体解锁</li>\n        <li>IPLC 专线游戏加速优化</li>\n        <li>7x24 优先工单支持</li>\n      </ul>\n    </div>\n    <div class=\"plan-step\">\n      <div class=\"plan-tag\">团队</div>\n      <div class=\"plan-name\">团队版</div>\n      <div class=\"plan-price\">¥85/月</div>\n      <div class=\"plan-annual\">按年付仅需 ¥850/年</div>\n      <ul>\n        <li>每月 1000GB 流量</li>\n        <li>支持 20 台设备同时在线</li>\n        <li>VIP 专属高带宽节点</li>\n        <li>支持企业定制路由</li>\n        <li>专属客户经理服务</li>\n      </ul>\n    </div>\n  </div>\n</section>\n\n<section id=\"guide\" class=\"band band-wine-dark\">\n  <h2>怎么开始用</h2>\n  <p>别担心，整个过程比你想的简单。四步走完，就能愉快地上网了。</p>\n  <div class=\"steps\">\n    <div class=\"step-card\">\n      <div class=\"num\">01</div>\n      <h3>挑个套餐</h3>\n      <p>看看自己平时大概用多少流量、有几台设备要连，然后选一个最顺眼的档位下单就行。</p>\n    </div>\n    <div class=\"step-card\">\n      <div class=\"num\">02</div>\n      <h3>下载客户端</h3>\n      <p>根据你的设备系统，从下方客户端列表里选一个合适的版本下载安装。</p>\n    </div>\n    <div class=\"step-card\">\n      <div class=\"num\">03</div>\n      <h3>填入订阅</h3>\n      <p>登录后在后台复制你的专属订阅链接，粘贴到客户端里，节点列表就会自动同步过来。</p>\n    </div>\n    <div class=\"step-card\">\n      <div class=\"num\">04</div>\n      <h3>连上节点</h3>\n      <p>挑一个延迟低的节点，点一下连接，然后就可以放心去追剧、打游戏或翻资料了。</p>\n    </div>\n  </div>\n</section>\n\n<section id=\"clients\" class=\"band band-ivory\">\n  <h2>客户端下载</h2>\n  <p>目前 Fishmix 支持主流平台，选一个和你设备匹配的版本就好。如果遇到安装问题，随时找我们聊聊。</p>\n  <div class=\"clients-list\">\n    <div class=\"client-card\">\n      <h3>Windows 客户端</h3>\n      <div class=\"meta\">适用 Windows 10 及以上</div>\n      <p class=\"desc\">支持系统托盘常驻、开机自启和分流规则自定义，日常使用最顺手的选择。</p>\n      <a href=\"#\">查看说明</a>\n    </div>\n    <div class=\"client-card\">\n      <h3>macOS 客户端</h3>\n      <div class=\"meta\">适用 macOS 11 及以上</div>\n      <p class=\"desc\">原生支持 Apple Silicon 和 Intel 芯片，菜单栏一键切换节点，清爽不占地方。</p>\n      <a href=\"#\">查看说明</a>\n    </div>\n    <div class=\"client-card\">\n      <h3>Android 客户端</h3>\n      <div class=\"meta\">适用 Android 8 及以上</div>\n      <p class=\"desc\">轻量省电，支持按应用分流，追剧和日常使用两不误。</p>\n      <a href=\"#\">查看说明</a>\n    </div>\n    <div class=\"client-card\">\n      <h3>iOS 客户端</h3>\n      <div class=\"meta\">适用 iOS 14 及以上</div>\n      <p class=\"desc\">通过 App Store 安装，配合订阅链接使用，操作简单，老少皆宜。</p>\n      <a href=\"#\">查看说明</a>\n    </div>\n  </div>\n</section>\n\n<section id=\"faq\" class=\"band band-ivory-dark\">\n  <h2>朋友们常问的问题</h2>\n  <p>把大家问得最多的问题分了几个类，你挑感兴趣的看看就好。</p>\n\n  <div class=\"faq-group\">\n    <h3>关于套餐和付费</h3>\n    <div class=\"faq-item\">\n      <div class=\"q\">流量用完了怎么办？</div>\n      <p>别担心，流量用完后可以按需加购加油包，也可以直接升级到更高档位的套餐，差价按剩余周期折算，很灵活。</p>\n    </div>\n    <div class=\"faq-item\">\n      <div class=\"q\">按年付和按月付有什么区别？</div>\n      <p>按年付相当于付 10 个月的钱用 12 个月，比按月付省下两个月的费用。如果你打算长期用，选年付更划算。</p>\n    </div>\n    <div class=\"faq-item\">\n      <div class=\"q\">可以随时更换套餐吗？</div>\n      <p>当然可以。升级套餐按剩余周期补差价就行，降级套餐则在下个计费周期生效。想换就换，不用纠结。</p>\n    </div>\n  </div>\n\n  <div class=\"faq-group\">\n    <h3>关于使用和设备</h3>\n    <div class=\"faq-item\">\n      <div class=\"q\">一台账号能在几台设备上同时用？</div>\n      <p>基础版支持 3 台、旗舰版 5 台、团队版 20 台同时在线。超过限制的话，最早连接的设备会自动让位给新设备。</p>\n    </div>\n    <div class=\"faq-item\">\n      <div class=\"q\">路由器上能用吗？</div>\n      <p>支持主流的 OpenWrt、软硬路由固件。你可以把订阅链接配置到路由器上，全家设备自动走加速线路，一劳永逸。</p>\n    </div>\n    <div class=\"faq-item\">\n      <div class=\"q\">换了手机怎么办？</div>\n      <p>在新手机上下载客户端、填入同样的订阅链接就行。旧手机上的连接会自动断开，不影响新设备使用。</p>\n    </div>\n  </div>\n\n  <div class=\"faq-group\">\n    <h3>关于线路和速度</h3>\n    <div class=\"faq-item\">\n      <div class=\"q\">追 Netflix 会被识别成代理吗？</div>\n      <p>旗舰版和团队版的节点都做了原生 IP 解锁处理，主流流媒体平台基本都能正常播放原区内容。基础版则解锁基础流媒体。</p>\n    </div>\n    <div class=\"faq-item\">\n      <div class=\"q\">打游戏延迟高吗？</div>\n      <p>旗舰版以上的套餐包含 IPLC 专线游戏加速优化，针对热门游戏区域做了路由调优，延迟和丢包都控制得比较低。</p>\n    </div>\n    <div class=\"faq-item\">\n      <div class=\"q\">晚高峰速度会掉吗？</div>\n      <p>我们会对高峰时段的带宽做动态调度，尽量让大家都跑得起来。如果你觉得某个节点慢了，换一个试试，通常会有改善。</p>\n    </div>\n  </div>\n</section>\n\n<section class=\"band band-wine\">\n  <p>还有其他问题？随时联系我们，朋友之间不用客气。</p>\n  <p>Fishmix · 陪你遨游无界网络</p>\n</section>\n</main>\n</div>\n</div>",
+          "hash": "1bb38f45fb91f11bc001131c066eb31fb3dea6dbc022c9f84bc5068044fe96f2",
+          "seo": {
+            "title": "Fishmix | 陪你遨游无界网络",
+            "keywords": "Fishmix,网络加速,流媒体解锁,专线加速",
+            "description": "Fishmix 带你轻松跨越网络边界，与朋友畅享原生流媒体与稳定加速，套餐灵活、服务贴心。"
+          },
+          "provider": "grok",
+          "model": "glm-5.3",
+          "design": {
+            "no": "6727",
+            "hero": "8 全宽色带分层堆叠",
+            "palette": "8 酒红配象牙白",
+            "nav": "2 左侧竖排目录",
+            "card": "2 粗描边直角",
+            "plans_view": "3 阶梯式递进排列",
+            "faq_view": "3 按主题分组",
+            "tone": "2 亲切的朋友式口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "oblbgcz.cn",
+    "host": "p-a82346edca.oblbgcz.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "2d4846fa7456f4c36aadf95dea3be1c27cd4962ef6a68461c6d1297d1b92a834",
+    "sitemap.xml": "da91f788f960e7736744cc0399476ba17f9dbd78aaaddabdd402df5bc5c4bd6f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "fb1b946ca00855cc3cc896fe7e85f50f401f9ff85e879d73f6337be779fd0a64",
+    "robots.txt": "afbf3265dbd1b92b6fe4848d15b96c86975fae521648ad7f668c2d653d69724c",
+    "b0072916e8c32228fb0e8a6e48ba4446.txt": "697bd097f8a8a2330a0c933cbec7b5a1cb69fe297578aececcdc92fd2030615b"
+  },
+  "revision": "04d2f536845102d68642d0654f6afb787a3ae3043b34cae18652f563065e5462"
+}
